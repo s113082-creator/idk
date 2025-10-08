@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>平面益智遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="background-canvas"></canvas>
+
+    <div id="start-screen">
+        <h1>選擇模式</h1>
+        <div class="mode-buttons">
+            <button id="start-classic-button">一般模式</button>
+            <button id="start-time-attack-button">計時模式 (2:00)</button>
+        </div>
+    </div>
+
+    <div id="game-wrapper" class="hidden">
+        <div id="game-container">
+            <canvas id="tetris" width="240" height="480"></canvas>
+            <div id="game-info">
+                <h2>分數</h2>
+                <p id="score">0</p>
+                <h2>最高分</h2>
+                <p id="high-score">0</p>
+                <div id="timer-container" class="hidden">
+                    <h2>時間</h2>
+                    <p id="timer">02:00</p>
+                </div>
+                <h2>下一個</h2>
+                <canvas id="next" width="80" height="80"></canvas>
+                <h2>暫存</h2>
+                <canvas id="hold" width="80" height="80"></canvas>
+                <button id="pause-button">暫停</button>
+            </div>
+        </div>
+        <div id="controls">
+            <p>使用方向鍵 ← → 移動 | ↑ 旋轉 | ↓ 加速</p>
+            <p>P 暫停/繼續</p>
+        </div>
+    </div>
+
+    <div id="game-over-screen" class="hidden">
+        <h1>遊戲結束</h1>
+        <p>你的分數: <span id="final-score">0</span></p>
+        <button id="restart-button">重新開始</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
